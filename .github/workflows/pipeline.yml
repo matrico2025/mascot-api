@@ -18,7 +18,7 @@ jobs:
           python-version: 3.13
       
       - name: Install Requirements
-        run: pip install --requirements development-requirements.txt
+        run: pip install --requirement development-requirements.txt
 
       - name: Lint code
         run: |
